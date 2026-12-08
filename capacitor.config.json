@@ -1,9 +1,0 @@
-{
-  "appId": "com.underworld.game",
-  "appName": "The Underworld",
-  "webDir": "dist",
-  "bundledWebRuntime": false,
-  "android": {
-    "allowMixedContent": false
-  }
-}
